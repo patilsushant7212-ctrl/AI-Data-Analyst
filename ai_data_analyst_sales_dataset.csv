@@ -1,0 +1,201 @@
+Order_ID,Order_Date,Product,Category,City,Quantity,Unit_Price,Sales,Payment_Mode,Customer_Type
+ORD0001,06-05-2026,Mobile,Electronics,Nagpur,1,30024,30024,Credit Card,New
+ORD0002,05-08-2026,Notebook,Stationery,Pune,1,115,115,UPI,New
+ORD0003,05-11-2026,T-Shirt,Fashion,Pune,2,917,1834,Credit Card,Returning
+ORD0004,23-05-2026,T-Shirt,Fashion,Pune,4,1003,4012,Credit Card,Returning
+ORD0005,21-04-2026,Shoes,Fashion,Kolhapur,3,1836,5508,UPI,New
+ORD0006,26-06-2026,Office Chair,Furniture,Chhatrapati Sambhajinagar,1,6440,6440,UPI,Returning
+ORD0007,10-02-2026,Notebook,Stationery,Chhatrapati Sambhajinagar,1,88,88,Debit Card,New
+ORD0008,29-05-2026,Mobile,Electronics,Mumbai,1,26935,26935,Credit Card,New
+ORD0009,22-11-2026,Office Chair,Furniture,Kolhapur,3,7214,21642,Credit Card,Returning
+ORD0010,17-05-2026,Shoes,Fashion,Mumbai,2,3945,7890,Credit Card,New
+ORD0011,19-05-2026,Headphones,Electronics,Nagpur,4,3908,15632,Debit Card,New
+ORD0012,25-07-2026,T-Shirt,Fashion,Chhatrapati Sambhajinagar,1,723,723,UPI,New
+ORD0013,02-12-2026,Pen Set,Stationery,Thane,3,134,402,Cash,Returning
+ORD0014,07-05-2026,Headphones,Electronics,Chhatrapati Sambhajinagar,3,1943,5829,Cash,Returning
+ORD0015,18-09-2026,Shoes,Fashion,Thane,2,1766,3532,UPI,New
+ORD0016,15-12-2026,Mobile,Electronics,Satara,2,22484,44968,UPI,Returning
+ORD0017,28-09-2026,Office Chair,Furniture,Chhatrapati Sambhajinagar,5,7334,36670,UPI,New
+ORD0018,25-11-2026,Notebook,Stationery,Kolhapur,3,138,414,UPI,Returning
+ORD0019,02-01-2026,Office Chair,Furniture,Chhatrapati Sambhajinagar,2,7216,14432,Credit Card,New
+ORD0020,12-04-2026,Jeans,Fashion,Nashik,5,2147,10735,Debit Card,New
+ORD0021,03-11-2026,Notebook,Stationery,Kolhapur,5,40,200,Cash,New
+ORD0022,03-05-2026,Mobile,Electronics,Pune,3,32153,96459,Credit Card,New
+ORD0023,30-09-2026,Mobile,Electronics,Nashik,4,16535,66140,Credit Card,Returning
+ORD0024,28-09-2026,Notebook,Stationery,Satara,2,73,146,Credit Card,New
+ORD0025,29-11-2026,Jeans,Fashion,Kolhapur,4,2275,9100,Cash,Returning
+ORD0026,02-02-2026,Mobile,Electronics,Kolhapur,2,26725,53450,UPI,New
+ORD0027,06-02-2026,Pen Set,Stationery,Pune,2,81,162,Credit Card,New
+ORD0028,21-09-2026,Laptop,Electronics,Nagpur,3,49643,148929,Debit Card,Returning
+ORD0029,20-10-2026,T-Shirt,Fashion,Thane,5,535,2675,Credit Card,Returning
+ORD0030,19-02-2026,Office Chair,Furniture,Satara,2,4272,8544,Debit Card,Returning
+ORD0031,11-12-2026,Office Chair,Furniture,Mumbai,4,3943,15772,UPI,Returning
+ORD0032,09-04-2026,Shoes,Fashion,Nagpur,1,2218,2218,Cash,New
+ORD0033,25-08-2026,Office Chair,Furniture,Nagpur,2,5781,11562,UPI,Returning
+ORD0034,30-11-2026,Notebook,Stationery,Pune,1,46,46,UPI,New
+ORD0035,04-09-2026,Headphones,Electronics,Nagpur,4,4778,19112,Cash,New
+ORD0036,19-07-2026,Headphones,Electronics,Chhatrapati Sambhajinagar,4,817,3268,Cash,Returning
+ORD0037,07-09-2026,Office Chair,Furniture,Nashik,5,8922,44610,Credit Card,Returning
+ORD0038,05-10-2026,T-Shirt,Fashion,Pune,1,993,993,Debit Card,New
+ORD0039,15-09-2026,Laptop,Electronics,Nashik,5,76246,381230,UPI,New
+ORD0040,12-12-2026,Headphones,Electronics,Nagpur,1,1356,1356,Cash,New
+ORD0041,01-11-2026,Pen Set,Stationery,Pune,2,228,456,UPI,Returning
+ORD0042,11-06-2026,Pen Set,Stationery,Chhatrapati Sambhajinagar,5,213,1065,Credit Card,Returning
+ORD0043,09-03-2026,T-Shirt,Fashion,Chhatrapati Sambhajinagar,3,805,2415,Cash,Returning
+ORD0044,15-11-2026,Mobile,Electronics,Mumbai,1,42034,42034,UPI,New
+ORD0045,28-06-2026,Notebook,Stationery,Mumbai,3,56,168,Credit Card,Returning
+ORD0046,06-10-2026,Jeans,Fashion,Chhatrapati Sambhajinagar,2,1797,3594,UPI,Returning
+ORD0047,01-03-2026,Mobile,Electronics,Mumbai,2,29332,58664,Credit Card,Returning
+ORD0048,25-06-2026,Jeans,Fashion,Nagpur,5,1331,6655,Debit Card,Returning
+ORD0049,21-11-2026,Jeans,Fashion,Satara,1,1089,1089,Debit Card,New
+ORD0050,23-11-2026,Laptop,Electronics,Chhatrapati Sambhajinagar,3,53573,160719,Credit Card,Returning
+ORD0051,05-01-2026,Notebook,Stationery,Mumbai,4,111,444,UPI,New
+ORD0052,09-07-2026,Notebook,Stationery,Nashik,1,146,146,Cash,New
+ORD0053,21-01-2026,Laptop,Electronics,Kolhapur,3,68897,206691,Credit Card,New
+ORD0054,14-11-2026,Mobile,Electronics,Nashik,3,38632,115896,Credit Card,New
+ORD0055,02-04-2026,Headphones,Electronics,Kolhapur,4,1003,4012,Cash,New
+ORD0056,25-02-2026,Jeans,Fashion,Satara,2,2336,4672,UPI,Returning
+ORD0057,29-06-2026,T-Shirt,Fashion,Chhatrapati Sambhajinagar,2,871,1742,Credit Card,New
+ORD0058,18-06-2026,Laptop,Electronics,Chhatrapati Sambhajinagar,2,71113,142226,UPI,Returning
+ORD0059,14-12-2026,Shoes,Fashion,Kolhapur,5,2837,14185,UPI,New
+ORD0060,16-05-2026,Jeans,Fashion,Pune,2,2089,4178,UPI,Returning
+ORD0061,07-11-2026,Shoes,Fashion,Mumbai,3,2987,8961,Cash,New
+ORD0062,12-08-2026,Jeans,Fashion,Pune,1,2351,2351,Credit Card,Returning
+ORD0063,19-06-2026,Office Chair,Furniture,Kolhapur,1,8941,8941,UPI,Returning
+ORD0064,29-07-2026,Notebook,Stationery,Kolhapur,3,125,375,Cash,Returning
+ORD0065,04-08-2026,Notebook,Stationery,Satara,2,64,128,Credit Card,Returning
+ORD0066,05-06-2026,Office Chair,Furniture,Chhatrapati Sambhajinagar,5,3503,17515,Credit Card,Returning
+ORD0067,14-06-2026,Pen Set,Stationery,Thane,5,247,1235,Cash,Returning
+ORD0068,28-03-2026,T-Shirt,Fashion,Mumbai,5,884,4420,Debit Card,Returning
+ORD0069,26-04-2026,Mobile,Electronics,Nagpur,2,32343,64686,Credit Card,New
+ORD0070,09-11-2026,Laptop,Electronics,Mumbai,2,76138,152276,Cash,Returning
+ORD0071,16-07-2026,Pen Set,Stationery,Thane,2,263,526,Cash,New
+ORD0072,06-08-2026,Headphones,Electronics,Nagpur,1,1673,1673,Credit Card,Returning
+ORD0073,04-03-2026,Laptop,Electronics,Thane,5,61331,306655,Credit Card,Returning
+ORD0074,12-06-2026,Notebook,Stationery,Thane,5,116,580,Cash,Returning
+ORD0075,13-05-2026,Headphones,Electronics,Nagpur,4,4486,17944,Debit Card,Returning
+ORD0076,09-02-2026,T-Shirt,Fashion,Chhatrapati Sambhajinagar,3,850,2550,Credit Card,Returning
+ORD0077,11-02-2026,Shoes,Fashion,Nashik,3,3412,10236,Credit Card,New
+ORD0078,02-02-2026,Office Chair,Furniture,Satara,2,5252,10504,Cash,Returning
+ORD0079,01-02-2026,Notebook,Stationery,Nagpur,4,93,372,Cash,Returning
+ORD0080,22-10-2026,Pen Set,Stationery,Satara,1,299,299,Cash,New
+ORD0081,19-07-2026,Shoes,Fashion,Satara,3,4286,12858,Credit Card,Returning
+ORD0082,06-09-2026,T-Shirt,Fashion,Pune,3,846,2538,Cash,Returning
+ORD0083,07-03-2026,Office Chair,Furniture,Pune,2,7328,14656,Cash,New
+ORD0084,25-08-2026,Mobile,Electronics,Nashik,4,20893,83572,UPI,Returning
+ORD0085,21-08-2026,Office Chair,Furniture,Kolhapur,3,5233,15699,Debit Card,Returning
+ORD0086,11-02-2026,Jeans,Fashion,Thane,4,1416,5664,UPI,New
+ORD0087,05-02-2026,Shoes,Fashion,Pune,2,3862,7724,UPI,New
+ORD0088,20-03-2026,T-Shirt,Fashion,Nagpur,1,1036,1036,Credit Card,Returning
+ORD0089,27-08-2026,Mobile,Electronics,Chhatrapati Sambhajinagar,5,26284,131420,Debit Card,New
+ORD0090,28-02-2026,Pen Set,Stationery,Nashik,5,271,1355,Debit Card,New
+ORD0091,22-10-2026,Pen Set,Stationery,Satara,1,159,159,Cash,New
+ORD0092,22-02-2026,Mobile,Electronics,Chhatrapati Sambhajinagar,5,27915,139575,UPI,New
+ORD0093,05-12-2026,Shoes,Fashion,Kolhapur,5,2954,14770,UPI,Returning
+ORD0094,24-02-2026,Laptop,Electronics,Satara,4,77125,308500,Debit Card,Returning
+ORD0095,25-09-2026,Headphones,Electronics,Chhatrapati Sambhajinagar,4,2242,8968,Cash,Returning
+ORD0096,15-06-2026,Office Chair,Furniture,Nagpur,5,5698,28490,UPI,Returning
+ORD0097,19-10-2026,Desk,Furniture,Satara,2,6306,12612,Debit Card,New
+ORD0098,07-09-2026,Desk,Furniture,Nagpur,3,3989,11967,Debit Card,Returning
+ORD0099,22-05-2026,Shoes,Fashion,Pune,3,3641,10923,Credit Card,New
+ORD0100,12-10-2026,T-Shirt,Fashion,Nagpur,4,900,3600,Cash,Returning
+ORD0101,31-05-2026,Desk,Furniture,Nagpur,1,3262,3262,Cash,New
+ORD0102,31-08-2026,Jeans,Fashion,Kolhapur,5,1655,8275,Cash,Returning
+ORD0103,06-06-2026,Shoes,Fashion,Chhatrapati Sambhajinagar,4,2309,9236,Credit Card,New
+ORD0104,02-10-2026,T-Shirt,Fashion,Nashik,3,522,1566,Credit Card,New
+ORD0105,02-11-2026,Desk,Furniture,Chhatrapati Sambhajinagar,3,6797,20391,UPI,New
+ORD0106,02-04-2026,Jeans,Fashion,Chhatrapati Sambhajinagar,2,1639,3278,UPI,New
+ORD0107,11-10-2026,Jeans,Fashion,Chhatrapati Sambhajinagar,1,1011,1011,Credit Card,Returning
+ORD0108,29-08-2026,Mobile,Electronics,Thane,1,30634,30634,Cash,Returning
+ORD0109,02-09-2026,Headphones,Electronics,Mumbai,1,2868,2868,UPI,Returning
+ORD0110,19-03-2026,Desk,Furniture,Nashik,1,2939,2939,Debit Card,New
+ORD0111,02-08-2026,T-Shirt,Fashion,Nagpur,1,971,971,Cash,Returning
+ORD0112,06-06-2026,Desk,Furniture,Pune,3,6012,18036,UPI,New
+ORD0113,11-02-2026,T-Shirt,Fashion,Nashik,3,1076,3228,Credit Card,New
+ORD0114,02-01-2026,Notebook,Stationery,Satara,1,60,60,Cash,Returning
+ORD0115,28-05-2026,Jeans,Fashion,Chhatrapati Sambhajinagar,1,1374,1374,Cash,New
+ORD0116,29-10-2026,T-Shirt,Fashion,Nagpur,3,1040,3120,Cash,New
+ORD0117,18-03-2026,Notebook,Stationery,Chhatrapati Sambhajinagar,2,122,244,Credit Card,New
+ORD0118,01-11-2026,Laptop,Electronics,Chhatrapati Sambhajinagar,2,65159,130318,Cash,New
+ORD0119,20-05-2026,Desk,Furniture,Thane,3,5797,17391,Cash,New
+ORD0120,15-06-2026,Pen Set,Stationery,Chhatrapati Sambhajinagar,1,190,190,UPI,New
+ORD0121,11-01-2026,T-Shirt,Fashion,Chhatrapati Sambhajinagar,5,1001,5005,UPI,New
+ORD0122,23-05-2026,Desk,Furniture,Nashik,5,6122,30610,Cash,Returning
+ORD0123,29-07-2026,Mobile,Electronics,Kolhapur,4,34803,139212,Debit Card,New
+ORD0124,11-09-2026,Headphones,Electronics,Chhatrapati Sambhajinagar,3,4172,12516,Cash,New
+ORD0125,10-05-2026,Desk,Furniture,Kolhapur,1,5076,5076,UPI,Returning
+ORD0126,05-10-2026,Notebook,Stationery,Thane,1,124,124,Cash,New
+ORD0127,15-11-2026,T-Shirt,Fashion,Thane,5,770,3850,Cash,New
+ORD0128,09-03-2026,T-Shirt,Fashion,Chhatrapati Sambhajinagar,3,962,2886,Cash,Returning
+ORD0129,23-03-2026,Mobile,Electronics,Chhatrapati Sambhajinagar,1,27682,27682,UPI,Returning
+ORD0130,25-08-2026,Mobile,Electronics,Mumbai,2,19435,38870,Credit Card,Returning
+ORD0131,20-05-2026,Jeans,Fashion,Satara,5,2344,11720,Cash,Returning
+ORD0132,16-03-2026,T-Shirt,Fashion,Satara,4,964,3856,Credit Card,New
+ORD0133,24-06-2026,Mobile,Electronics,Chhatrapati Sambhajinagar,3,39193,117579,UPI,Returning
+ORD0134,04-12-2026,Jeans,Fashion,Thane,5,2087,10435,Credit Card,Returning
+ORD0135,20-06-2026,Notebook,Stationery,Satara,4,84,336,Cash,Returning
+ORD0136,16-07-2026,T-Shirt,Fashion,Nagpur,2,985,1970,Cash,New
+ORD0137,15-07-2026,Shoes,Fashion,Satara,4,4088,16352,Credit Card,Returning
+ORD0138,30-10-2026,Laptop,Electronics,Kolhapur,2,77918,155836,UPI,Returning
+ORD0139,08-01-2026,Mobile,Electronics,Nashik,5,41945,209725,Cash,New
+ORD0140,23-06-2026,Mobile,Electronics,Satara,4,29368,117472,UPI,Returning
+ORD0141,17-11-2026,Notebook,Stationery,Thane,4,80,320,UPI,New
+ORD0142,16-02-2026,T-Shirt,Fashion,Satara,3,632,1896,UPI,New
+ORD0143,15-01-2026,Desk,Furniture,Pune,2,4953,9906,Debit Card,New
+ORD0144,09-08-2026,Jeans,Fashion,Nashik,3,1667,5001,Credit Card,Returning
+ORD0145,31-03-2026,Pen Set,Stationery,Mumbai,2,123,246,Cash,New
+ORD0146,29-04-2026,Desk,Furniture,Thane,5,3672,18360,Debit Card,Returning
+ORD0147,28-05-2026,Jeans,Fashion,Nashik,1,1852,1852,UPI,Returning
+ORD0148,24-11-2026,Shoes,Fashion,Satara,5,2425,12125,Debit Card,Returning
+ORD0149,05-09-2026,Jeans,Fashion,Mumbai,2,1687,3374,Credit Card,Returning
+ORD0150,01-06-2026,Pen Set,Stationery,Chhatrapati Sambhajinagar,3,227,681,UPI,Returning
+ORD0151,26-01-2026,Jeans,Fashion,Thane,1,2059,2059,Debit Card,New
+ORD0152,22-11-2026,Pen Set,Stationery,Nagpur,3,136,408,Debit Card,New
+ORD0153,14-08-2026,Mobile,Electronics,Pune,1,32246,32246,Debit Card,New
+ORD0154,01-08-2026,Mobile,Electronics,Nashik,3,33411,100233,Credit Card,New
+ORD0155,14-09-2026,Notebook,Stationery,Chhatrapati Sambhajinagar,3,107,321,Credit Card,Returning
+ORD0156,28-02-2026,Desk,Furniture,Thane,3,5274,15822,UPI,New
+ORD0157,07-07-2026,T-Shirt,Fashion,Mumbai,4,970,3880,Cash,New
+ORD0158,21-08-2026,Jeans,Fashion,Kolhapur,5,1153,5765,Debit Card,Returning
+ORD0159,30-04-2026,Shoes,Fashion,Thane,1,3964,3964,UPI,Returning
+ORD0160,02-02-2026,Pen Set,Stationery,Thane,2,245,490,Debit Card,Returning
+ORD0161,20-01-2026,Mobile,Electronics,Chhatrapati Sambhajinagar,2,14971,29942,Cash,New
+ORD0162,18-07-2026,Mobile,Electronics,Thane,2,20890,41780,Debit Card,Returning
+ORD0163,02-12-2026,Pen Set,Stationery,Mumbai,2,186,372,Cash,Returning
+ORD0164,09-07-2026,Jeans,Fashion,Nagpur,1,2313,2313,Cash,Returning
+ORD0165,08-07-2026,T-Shirt,Fashion,Kolhapur,3,501,1503,UPI,Returning
+ORD0166,21-08-2026,Jeans,Fashion,Mumbai,2,1150,2300,Credit Card,New
+ORD0167,06-03-2026,Laptop,Electronics,Nagpur,3,60962,182886,UPI,New
+ORD0168,30-04-2026,Pen Set,Stationery,Kolhapur,2,288,576,Credit Card,New
+ORD0169,04-10-2026,Jeans,Fashion,Chhatrapati Sambhajinagar,2,1166,2332,Credit Card,New
+ORD0170,03-07-2026,Laptop,Electronics,Nagpur,2,45973,91946,Debit Card,New
+ORD0171,06-03-2026,Headphones,Electronics,Satara,3,1229,3687,UPI,New
+ORD0172,20-09-2026,Desk,Furniture,Mumbai,4,5465,21860,Cash,New
+ORD0173,04-12-2026,Pen Set,Stationery,Chhatrapati Sambhajinagar,1,266,266,Cash,New
+ORD0174,07-08-2026,Laptop,Electronics,Mumbai,4,71320,285280,Cash,Returning
+ORD0175,08-11-2026,Mobile,Electronics,Nashik,1,33109,33109,UPI,New
+ORD0176,27-10-2026,Jeans,Fashion,Kolhapur,5,2196,10980,Cash,Returning
+ORD0177,20-02-2026,Desk,Furniture,Mumbai,5,6024,30120,Credit Card,Returning
+ORD0178,23-06-2026,Desk,Furniture,Thane,2,5889,11778,Cash,Returning
+ORD0179,10-06-2026,Mobile,Electronics,Chhatrapati Sambhajinagar,3,39968,119904,Debit Card,New
+ORD0180,13-02-2026,Desk,Furniture,Mumbai,1,3247,3247,Cash,New
+ORD0181,31-01-2026,Shoes,Fashion,Kolhapur,2,3478,6956,UPI,Returning
+ORD0182,27-01-2026,Shoes,Fashion,Chhatrapati Sambhajinagar,4,4153,16612,Debit Card,Returning
+ORD0183,21-03-2026,Mobile,Electronics,Thane,5,25942,129710,Credit Card,New
+ORD0184,28-02-2026,Shoes,Fashion,Chhatrapati Sambhajinagar,5,2705,13525,Credit Card,Returning
+ORD0185,12-12-2026,Notebook,Stationery,Pune,5,118,590,Debit Card,New
+ORD0186,23-06-2026,Headphones,Electronics,Kolhapur,3,3331,9993,UPI,New
+ORD0187,05-02-2026,Headphones,Electronics,Nashik,5,4083,20415,UPI,New
+ORD0188,03-08-2026,Notebook,Stationery,Thane,2,88,176,Debit Card,New
+ORD0189,16-06-2026,Shoes,Fashion,Mumbai,3,4155,12465,UPI,New
+ORD0190,12-12-2026,Headphones,Electronics,Mumbai,5,1207,6035,Debit Card,Returning
+ORD0191,15-08-2026,Office Chair,Furniture,Satara,4,8473,33892,Debit Card,New
+ORD0192,09-08-2026,Notebook,Stationery,Mumbai,1,84,84,Debit Card,Returning
+ORD0193,23-04-2026,Notebook,Stationery,Satara,3,45,135,UPI,New
+ORD0194,12-03-2026,T-Shirt,Fashion,Chhatrapati Sambhajinagar,3,616,1848,Debit Card,Returning
+ORD0195,09-08-2026,Mobile,Electronics,Nashik,1,44596,44596,Credit Card,Returning
+ORD0196,14-10-2026,Notebook,Stationery,Kolhapur,2,104,208,UPI,Returning
+ORD0197,24-08-2026,Laptop,Electronics,Mumbai,4,46228,184912,Debit Card,Returning
+ORD0198,24-11-2026,Pen Set,Stationery,Satara,4,261,1044,Debit Card,New
+ORD0199,29-03-2026,Office Chair,Furniture,Thane,1,6160,6160,Debit Card,New
+ORD0200,12-08-2026,Office Chair,Furniture,Satara,1,5493,5493,UPI,Returning
